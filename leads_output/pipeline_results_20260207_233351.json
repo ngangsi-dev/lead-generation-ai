@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "start_time": "2026-02-07T23:30:49.911333",
+  "query": "site:instagram.com \"Politics\" AND (\"San Antonio, Texas\") AND (\"@gmail.com\" OR \"@yahoo.com\" OR \"@outlook.com\")",
+  "niche": "politics",
+  "max_pages": "UNLIMITED (Exhaustive)",
+  "scraped_pages": 25,
+  "scraped_results": 922,
+  "processed_results": 86,
+  "valid_leads": 86,
+  "csv_file": "politics.csv",
+  "error": null,
+  "api_calls_saved": 897,
+  "scraper_used": [
+    "google_page_based"
+  ],
+  "duplicate_stats": {
+    "new_leads": 0,
+    "duplicates": 86,
+    "cross_niche_duplicates": 86
+  },
+  "end_time": "2026-02-07T23:33:51.824432",
+  "duration_minutes": 3.0318849833333332
+}

@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "start_time": "2026-02-05T23:45:00.928680",
+  "query": "site:instagram.com \"Weight Loss\" AND (\"Milwaukee, Wisconsin\") AND (\"@gmail.com\" OR \"@yahoo.com\" OR \"@outlook.com\")",
+  "niche": "weight_loss",
+  "max_pages": "UNLIMITED (Exhaustive)",
+  "scraped_pages": 4,
+  "scraped_results": 124,
+  "processed_results": 12,
+  "valid_leads": 12,
+  "csv_file": "weight_loss.csv",
+  "error": null,
+  "api_calls_saved": 120,
+  "scraper_used": [
+    "google_page_based"
+  ],
+  "duplicate_stats": {
+    "new_leads": 5,
+    "duplicates": 7,
+    "cross_niche_duplicates": 7
+  },
+  "end_time": "2026-02-05T23:50:14.070737",
+  "duration_minutes": 5.219034283333333
+}

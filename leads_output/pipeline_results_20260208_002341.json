@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "start_time": "2026-02-08T00:14:58.813037",
+  "query": "site:instagram.com \"Politics\" AND (\"Albuquerque, New Mexico\") AND (\"@gmail.com\" OR \"@yahoo.com\" OR \"@outlook.com\")",
+  "niche": "politics",
+  "max_pages": "UNLIMITED (Exhaustive)",
+  "scraped_pages": 15,
+  "scraped_results": 473,
+  "processed_results": 38,
+  "valid_leads": 38,
+  "csv_file": "politics.csv",
+  "error": null,
+  "api_calls_saved": 458,
+  "scraper_used": [
+    "google_page_based"
+  ],
+  "duplicate_stats": {
+    "new_leads": 29,
+    "duplicates": 9,
+    "cross_niche_duplicates": 9
+  },
+  "end_time": "2026-02-08T00:23:41.576310",
+  "duration_minutes": 8.712721216666667
+}

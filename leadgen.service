@@ -1,0 +1,25 @@
+# Example configuration for systemd service (Linux)
+[Unit]
+Description=Automated Lead Generation System
+After=network.target
+
+[Service]
+Type=simple
+User=your_username
+WorkingDirectory=/path/to/lead_generation_system
+Environment=PYTHONPATH=/path/to/lead_generation_system
+ExecStart=/usr/bin/python3 /path/to/lead_generation_system/scheduler.py
+Restart=always
+RestartSec=60
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
+
+# Installation commands:
+# sudo cp leadgen.service /etc/systemd/system/
+# sudo systemctl daemon-reload
+# sudo systemctl enable leadgen
+# sudo systemctl start leadgen
+# sudo systemctl status leadgen

@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "start_time": "2026-02-07T23:04:43.181097",
+  "query": "site:instagram.com \"Politics\" AND (\"Houston, Texas\") AND (\"@gmail.com\" OR \"@yahoo.com\" OR \"@outlook.com\")",
+  "niche": "politics",
+  "max_pages": "UNLIMITED (Exhaustive)",
+  "scraped_pages": 30,
+  "scraped_results": 1094,
+  "processed_results": 85,
+  "valid_leads": 85,
+  "csv_file": "politics.csv",
+  "error": null,
+  "api_calls_saved": 1064,
+  "scraper_used": [
+    "google_page_based"
+  ],
+  "duplicate_stats": {
+    "new_leads": 15,
+    "duplicates": 70,
+    "cross_niche_duplicates": 70
+  },
+  "end_time": "2026-02-07T23:23:46.093166",
+  "duration_minutes": 19.048534483333334
+}

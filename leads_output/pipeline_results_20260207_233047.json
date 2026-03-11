@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "start_time": "2026-02-07T23:27:28.199291",
+  "query": "site:instagram.com \"Politics\" AND (\"Philadelphia, Pennsylvania\") AND (\"@gmail.com\" OR \"@yahoo.com\" OR \"@outlook.com\")",
+  "niche": "politics",
+  "max_pages": "UNLIMITED (Exhaustive)",
+  "scraped_pages": 26,
+  "scraped_results": 864,
+  "processed_results": 46,
+  "valid_leads": 46,
+  "csv_file": "politics.csv",
+  "error": null,
+  "api_calls_saved": 838,
+  "scraper_used": [
+    "google_page_based"
+  ],
+  "duplicate_stats": {
+    "new_leads": 0,
+    "duplicates": 46,
+    "cross_niche_duplicates": 46
+  },
+  "end_time": "2026-02-07T23:30:47.578804",
+  "duration_minutes": 3.322991883333333
+}

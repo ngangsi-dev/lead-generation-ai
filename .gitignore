@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+lead_gen_env/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+
+# Cache directories
+cache/
+cache_test/
+
+# Logs
+*.log
+
+# Output files (optional - uncomment if you don't want to track leads)
+# leads_output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

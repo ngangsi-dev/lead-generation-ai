@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "start_time": "2026-02-07T23:01:13.015827",
+  "query": "site:instagram.com \"Politics\" AND (\"Chicago, Illinois\") AND (\"@gmail.com\" OR \"@yahoo.com\" OR \"@outlook.com\")",
+  "niche": "politics",
+  "max_pages": "UNLIMITED (Exhaustive)",
+  "scraped_pages": 29,
+  "scraped_results": 1030,
+  "processed_results": 108,
+  "valid_leads": 108,
+  "csv_file": "politics.csv",
+  "error": null,
+  "api_calls_saved": 1001,
+  "scraper_used": [
+    "google_page_based"
+  ],
+  "duplicate_stats": {
+    "new_leads": 0,
+    "duplicates": 108,
+    "cross_niche_duplicates": 108
+  },
+  "end_time": "2026-02-07T23:04:41.098161",
+  "duration_minutes": 3.4680389000000003
+}

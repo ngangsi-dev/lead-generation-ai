@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "start_time": "2026-02-07T23:23:48.964752",
+  "query": "site:instagram.com \"Politics\" AND (\"Phoenix, Arizona\") AND (\"@gmail.com\" OR \"@yahoo.com\" OR \"@outlook.com\")",
+  "niche": "politics",
+  "max_pages": "UNLIMITED (Exhaustive)",
+  "scraped_pages": 1,
+  "scraped_results": 33,
+  "processed_results": 4,
+  "valid_leads": 4,
+  "csv_file": "politics.csv",
+  "error": null,
+  "api_calls_saved": 32,
+  "scraper_used": [
+    "google_page_based"
+  ],
+  "duplicate_stats": {
+    "new_leads": 0,
+    "duplicates": 4,
+    "cross_niche_duplicates": 4
+  },
+  "end_time": "2026-02-07T23:27:25.714749",
+  "duration_minutes": 3.61249995
+}

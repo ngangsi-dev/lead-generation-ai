@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "start_time": "2026-02-07T22:46:53.993808",
+  "query": "site:instagram.com \"Politics\" AND (\"New York, New York\") AND (\"@gmail.com\" OR \"@yahoo.com\" OR \"@outlook.com\")",
+  "niche": "politics",
+  "max_pages": "UNLIMITED (Exhaustive)",
+  "scraped_pages": 27,
+  "scraped_results": 976,
+  "processed_results": 75,
+  "valid_leads": 75,
+  "csv_file": "politics.csv",
+  "error": null,
+  "api_calls_saved": 949,
+  "scraper_used": [
+    "google_page_based"
+  ],
+  "duplicate_stats": {
+    "new_leads": 0,
+    "duplicates": 75,
+    "cross_niche_duplicates": 75
+  },
+  "end_time": "2026-02-07T22:57:04.089009",
+  "duration_minutes": 10.168253349999999
+}
